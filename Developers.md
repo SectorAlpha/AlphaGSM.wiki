@@ -107,6 +107,8 @@ Representative implementations:
 - [src/gamemodules/minecraft/vanilla.py](https://github.com/SectorAlpha/AlphaGSM/blob/master/src/gamemodules/minecraft/vanilla.py)
 - [src/gamemodules/teamfortress2.py](https://github.com/SectorAlpha/AlphaGSM/blob/master/src/gamemodules/teamfortress2.py)
 - [src/gamemodules/counterstrikeglobaloffensive.py](https://github.com/SectorAlpha/AlphaGSM/blob/master/src/gamemodules/counterstrikeglobaloffensive.py)
+- [src/gamemodules/cssserver.py](https://github.com/SectorAlpha/AlphaGSM/blob/master/src/gamemodules/cssserver.py)
+- [src/gamemodules/csserver.py](https://github.com/SectorAlpha/AlphaGSM/blob/master/src/gamemodules/csserver.py)
 
 ## Datastore Model
 
