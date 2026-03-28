@@ -6,257 +6,257 @@ If you are not sure where to start, pick your server below and follow that guide
 
 ## Server Guides
 
-- [Abiotic Factor](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/abfserver.md)
-- [Assetto Corsa Competizione](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/accserver.md)
-- [Assetto Corsa](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/acserver.md)
-- [Action: Source](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/ahl2server.md)
-- [Action Half-Life](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/ahlserver.md)
-- [Alien Arena](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/alienarenaserver.md)
-- [Aloft](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/aloftserver.md)
-- [Argo](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/argoserver.md)
-- [ARK: Survival Evolved](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/ark.md)
-- [ARK: Survival Ascended](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/arksurvivalascended.md)
-- [Arma 2 Combined Operations](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/arma2coserver.md)
-- [Namespaced Arma 3 Altis Life](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/arma3-altislife.md)
-- [arma3.DEFAULT](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/arma3-default.md)
-- [Namespaced Arma 3 Desolation Redux](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/arma3-desolationredux.md)
-- [Namespaced Arma 3 Epoch](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/arma3-epoch.md)
-- [Namespaced Arma 3 Exile](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/arma3-exile.md)
-- [arma3.headless](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/arma3-headless.md)
-- [Namespaced Arma 3 vanilla](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/arma3-vanilla.md)
-- [Namespaced Arma 3 Wasteland](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/arma3-wasteland.md)
-- [Arma 3 Altis Life](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/arma3altislifeserver.md)
-- [Arma 3 Desolation Redux](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/arma3desolationreduxserver.md)
-- [Arma 3 Epoch](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/arma3epochserver.md)
-- [Arma 3 Exile](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/arma3exileserver.md)
-- [Arma 3 headless client](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/arma3headlessserver.md)
-- [Arma 3](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/arma3server.md)
-- [Arma 3 Wasteland](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/arma3wastelandserver.md)
-- [Arma Reforger](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/armarserver.md)
-- [ASKA](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/askaserver.md)
-- [ASTRONEER](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/astroneerserver.md)
-- [ATLAS](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/atlasserver.md)
-- [American Truck Simulator](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/atsserver.md)
-- [Avorion](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/avserver.md)
-- [Mount & Blade II: Bannerlord](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/bannerlordserver.md)
-- [BattleBit Remastered](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/battlebitserver.md)
-- [Battle Cry of Freedom](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/battlecryoffreedomserver.md)
-- [BrainBread 2](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/bb2server.md)
-- [BrainBread](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/bbserver.md)
-- [Base Defense](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/bdserver.md)
-- [Battlefield 1942](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/bf1942server.md)
-- [Battlefield Vietnam](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/bfvserver.md)
-- [Call of Duty: Black Ops III](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/blackops3server.md)
-- [Blackwake](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/blackwakeserver.md)
-- [Black Mesa: Deathmatch](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/bmdmserver.md)
-- [Beasts of Bermuda](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/bobserver.md)
-- [Ballistic Overkill](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/boserver.md)
-- [Brickadia](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/brickadiaserver.md)
-- [BROKE PROTOCOL](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/brokeprotocolserver.md)
-- [Blade Symphony](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/bsserver.md)
-- [BATTALION: Legacy](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/btlserver.md)
-- [Barotrauma](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/btserver.md)
-- [Codename CURE](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/ccserver.md)
-- [Chivalry: Medieval Warfare](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/chivalryserver.md)
-- [Citadel: Forged With Fire](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/citadelserver.md)
-- [Core Keeper](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/ckserver.md)
-- [Call of Duty 2](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/cod2server.md)
-- [Call of Duty 4](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/cod4server.md)
-- [Call of Duty](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/codserver.md)
-- [Call of Duty: United Offensive](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/coduoserver.md)
-- [Call of Duty: World at War](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/codwawserver.md)
-- [Colony Survival](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/colserver.md)
-- [Conan Exiles](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/conanexiles.md)
+- [[Abiotic Factor|Abfserver]]
+- [[Assetto Corsa Competizione|Accserver]]
+- [[Assetto Corsa|Acserver]]
+- [[Action: Source|Ahl2server]]
+- [[Action Half-Life|Ahlserver]]
+- [[Alien Arena|Alienarenaserver]]
+- [[Aloft|Aloftserver]]
+- [[Argo|Argoserver]]
+- [[ARK: Survival Evolved|Ark]]
+- [[ARK: Survival Ascended|Arksurvivalascended]]
+- [[Arma 2 Combined Operations|Arma2coserver]]
+- [[Namespaced Arma 3 Altis Life|Arma3-Altislife]]
+- [[arma3.DEFAULT|Arma3-Default]]
+- [[Namespaced Arma 3 Desolation Redux|Arma3-Desolationredux]]
+- [[Namespaced Arma 3 Epoch|Arma3-Epoch]]
+- [[Namespaced Arma 3 Exile|Arma3-Exile]]
+- [[arma3.headless|Arma3-Headless]]
+- [[Namespaced Arma 3 vanilla|Arma3-Vanilla]]
+- [[Namespaced Arma 3 Wasteland|Arma3-Wasteland]]
+- [[Arma 3 Altis Life|Arma3altislifeserver]]
+- [[Arma 3 Desolation Redux|Arma3desolationreduxserver]]
+- [[Arma 3 Epoch|Arma3epochserver]]
+- [[Arma 3 Exile|Arma3exileserver]]
+- [[Arma 3 headless client|Arma3headlessserver]]
+- [[Arma 3|Arma3server]]
+- [[Arma 3 Wasteland|Arma3wastelandserver]]
+- [[Arma Reforger|Armarserver]]
+- [[ASKA|Askaserver]]
+- [[ASTRONEER|Astroneerserver]]
+- [[ATLAS|Atlasserver]]
+- [[American Truck Simulator|Atsserver]]
+- [[Avorion|Avserver]]
+- [[Mount & Blade II: Bannerlord|Bannerlordserver]]
+- [[BattleBit Remastered|Battlebitserver]]
+- [[Battle Cry of Freedom|Battlecryoffreedomserver]]
+- [[BrainBread 2|Bb2server]]
+- [[BrainBread|Bbserver]]
+- [[Base Defense|Bdserver]]
+- [[Battlefield 1942|Bf1942server]]
+- [[Battlefield Vietnam|Bfvserver]]
+- [[Call of Duty: Black Ops III|Blackops3server]]
+- [[Blackwake|Blackwakeserver]]
+- [[Black Mesa: Deathmatch|Bmdmserver]]
+- [[Beasts of Bermuda|Bobserver]]
+- [[Ballistic Overkill|Boserver]]
+- [[Brickadia|Brickadiaserver]]
+- [[BROKE PROTOCOL|Brokeprotocolserver]]
+- [[Blade Symphony|Bsserver]]
+- [[BATTALION: Legacy|Btlserver]]
+- [[Barotrauma|Btserver]]
+- [[Codename CURE|Ccserver]]
+- [[Chivalry: Medieval Warfare|Chivalryserver]]
+- [[Citadel: Forged With Fire|Citadelserver]]
+- [[Core Keeper|Ckserver]]
+- [[Call of Duty 2|Cod2server]]
+- [[Call of Duty 4|Cod4server]]
+- [[Call of Duty|Codserver]]
+- [[Call of Duty: United Offensive|Coduoserver]]
+- [[Call of Duty: World at War|Codwawserver]]
+- [[Colony Survival|Colserver]]
+- [[Conan Exiles|Conanexiles]]
 - [[Counter-Strike: Global Offensive|Counter-Strike-Global-Offensive]]
-- [counterstrike2](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/counterstrike2.md)
-- [CS:GO-specific](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/counterstrikeglobaloffensive.md)
-- [Craftopia](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/craftopiaserver.md)
-- [CryoFall](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/cryofallserver.md)
-- [cs2server](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/cs2server.md)
-- [Counter-Strike: Condition Zero](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/csczserver.md)
-- [csgo](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/csgo.md)
-- [csgoserver](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/csgoserver.md)
-- [Counter-Strike](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/csserver.md)
-- [Counter-Strike: Source](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/cssserver.md)
-- [Double Action: Boogaloo](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/dabserver.md)
-- [Dark and Light](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/darkandlightserver.md)
-- [Day of Dragons](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/dayofdragonsserver.md)
-- [DayZ Arma 2 Epoch](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/dayzarma2epochserver.md)
-- [DayZ](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/dayzserver.md)
-- [Dead Matter](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/deadmatterserver.md)
-- [DeadPoly](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/deadpolyserver.md)
-- [Deathmatch Classic](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/dmcserver.md)
-- [Day of Defeat](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/dodserver.md)
-- [Day of Defeat: Source](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/dodsserver.md)
-- [Day of Infamy](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/doiserver.md)
-- [Don't Starve Together](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/dstserver.md)
-- [DUCKSIDE](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/ducksideserver.md)
-- [Dystopia](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/dysserver.md)
-- [Eco](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/ecoserver.md)
-- [Empyrion - Galactic Survival](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/empyrionserver.md)
-- [Empires Mod](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/emserver.md)
-- [Enshrouded](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/enshrouded.md)
-- [ET: Legacy](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/etlegacyserver.md)
-- [Euro Truck Simulator 2](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/ets2server.md)
-- [Exfil](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/exfilserver.md)
-- [Fear the Night](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/fearthenightserver.md)
-- [Fistful of Frags](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/fofserver.md)
-- [FOUNDRY](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/foundryserver.md)
-- [Frozen Flame](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/frozenflameserver.md)
-- [Garrys Mod](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/gmodserver.md)
-- [GoldenEye: Source](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/goldeneyesourceserver.md)
-- [GRAV](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/gravserver.md)
-- [GROUND BRANCH](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/groundbranchserver.md)
-- [GTA FiveM](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/gtafivemserver.md)
-- [Heat](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/heatserver.md)
-- [Hell Let Loose](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/hellletlooseserver.md)
-- [Half-Life 2: Deathmatch](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/hl2dmserver.md)
-- [Half-Life: Deathmatch](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/hldmserver.md)
-- [Half-Life Deathmatch: Source](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/hldmsserver.md)
-- [HogWarp](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/hogwarpserver.md)
-- [Hurtworld](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/hurtworldserver.md)
-- [Humanitz](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/hzserver.md)
-- [Icarus](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/icarusserver.md)
-- [Identity](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/identityserver.md)
-- [Insurgency](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/insserver.md)
-- [Insurgency: Sandstorm](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/inssserver.md)
-- [Interstellar Rift](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/interstellarriftserver.md)
-- [IOSoccer](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/iosserver.md)
-- [Just Cause 2](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/jc2server.md)
-- [Just Cause 3](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/jc3server.md)
-- [Jedi Knight II: Jedi Outcast](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/jk2server.md)
-- [Kerbal Space Program community](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/kerbalspaceprogramserver.md)
-- [Killing Floor 2](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/kf2server.md)
-- [Killing Floor](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/kfserver.md)
-- [Left 4 Dead 2](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/l4d2server.md)
-- [Left 4 Dead](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/l4dserver.md)
-- [Last Oasis](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/lastoasisserver.md)
-- [Life is Feudal: Your Own](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/lifeisfeudalserver.md)
-- [Longvinter](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/longvinterserver.md)
-- [Medieval Engineers](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/medievalengineersserver.md)
-- [Memories of Mars](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/memoriesofmarsserver.md)
-- [Minecraft Bedrock Edition](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/minecraft-bedrock.md)
-- [Collect and store configuration values for a Bungeecord](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/minecraft-bungeecord.md)
-- [Common Minecraft](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/minecraft-custom.md)
-- [minecraft.DEFAULT](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/minecraft-default.md)
-- [minecraft.paper](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/minecraft-paper.md)
-- [Resolve the direct](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/minecraft-tekkit.md)
+- [[counterstrike2|Counterstrike2]]
+- [[CS:GO-specific|Counterstrikeglobaloffensive]]
+- [[Craftopia|Craftopiaserver]]
+- [[CryoFall|Cryofallserver]]
+- [[cs2server|Cs2server]]
+- [[Counter-Strike: Condition Zero|Csczserver]]
+- [[csgo|Csgo]]
+- [[csgoserver|Csgoserver]]
+- [[Counter-Strike|Csserver]]
+- [[Counter-Strike: Source|Cssserver]]
+- [[Double Action: Boogaloo|Dabserver]]
+- [[Dark and Light|Darkandlightserver]]
+- [[Day of Dragons|Dayofdragonsserver]]
+- [[DayZ Arma 2 Epoch|Dayzarma2epochserver]]
+- [[DayZ|Dayzserver]]
+- [[Dead Matter|Deadmatterserver]]
+- [[DeadPoly|Deadpolyserver]]
+- [[Deathmatch Classic|Dmcserver]]
+- [[Day of Defeat|Dodserver]]
+- [[Day of Defeat: Source|Dodsserver]]
+- [[Day of Infamy|Doiserver]]
+- [[Don't Starve Together|Dstserver]]
+- [[DUCKSIDE|Ducksideserver]]
+- [[Dystopia|Dysserver]]
+- [[Eco|Ecoserver]]
+- [[Empyrion - Galactic Survival|Empyrionserver]]
+- [[Empires Mod|Emserver]]
+- [[Enshrouded|Enshrouded]]
+- [[ET: Legacy|Etlegacyserver]]
+- [[Euro Truck Simulator 2|Ets2server]]
+- [[Exfil|Exfilserver]]
+- [[Fear the Night|Fearthenightserver]]
+- [[Fistful of Frags|Fofserver]]
+- [[FOUNDRY|Foundryserver]]
+- [[Frozen Flame|Frozenflameserver]]
+- [[Garrys Mod|Gmodserver]]
+- [[GoldenEye: Source|Goldeneyesourceserver]]
+- [[GRAV|Gravserver]]
+- [[GROUND BRANCH|Groundbranchserver]]
+- [[GTA FiveM|Gtafivemserver]]
+- [[Heat|Heatserver]]
+- [[Hell Let Loose|Hellletlooseserver]]
+- [[Half-Life 2: Deathmatch|Hl2dmserver]]
+- [[Half-Life: Deathmatch|Hldmserver]]
+- [[Half-Life Deathmatch: Source|Hldmsserver]]
+- [[HogWarp|Hogwarpserver]]
+- [[Hurtworld|Hurtworldserver]]
+- [[Humanitz|Hzserver]]
+- [[Icarus|Icarusserver]]
+- [[Identity|Identityserver]]
+- [[Insurgency|Insserver]]
+- [[Insurgency: Sandstorm|Inssserver]]
+- [[Interstellar Rift|Interstellarriftserver]]
+- [[IOSoccer|Iosserver]]
+- [[Just Cause 2|Jc2server]]
+- [[Just Cause 3|Jc3server]]
+- [[Jedi Knight II: Jedi Outcast|Jk2server]]
+- [[Kerbal Space Program community|Kerbalspaceprogramserver]]
+- [[Killing Floor 2|Kf2server]]
+- [[Killing Floor|Kfserver]]
+- [[Left 4 Dead 2|L4d2server]]
+- [[Left 4 Dead|L4dserver]]
+- [[Last Oasis|Lastoasisserver]]
+- [[Life is Feudal: Your Own|Lifeisfeudalserver]]
+- [[Longvinter|Longvinterserver]]
+- [[Medieval Engineers|Medievalengineersserver]]
+- [[Memories of Mars|Memoriesofmarsserver]]
+- [[Minecraft Bedrock Edition|Minecraft-Bedrock]]
+- [[Collect and store configuration values for a Bungeecord|Minecraft-Bungeecord]]
+- [[Common Minecraft|Minecraft-Custom]]
+- [[minecraft.DEFAULT|Minecraft-Default]]
+- [[minecraft.paper|Minecraft-Paper]]
+- [[Resolve the direct|Minecraft-Tekkit]]
 - [[Minecraft Vanilla|Minecraft-Vanilla]]
-- [minecraft.velocity](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/minecraft-velocity.md)
-- [minecraft.waterfall](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/minecraft-waterfall.md)
-- [Miscreated](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/miscreatedserver.md)
-- [Mordhau](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/mordserver.md)
-- [Motor Town: Behind The Wheel](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/motortownserver.md)
-- [Multi Theft Auto](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/mtaserver.md)
-- [Mumble](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/mumbleserver.md)
-- [Call of Duty: Modern Warfare 3](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/mw3server.md)
-- [MX Bikes](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/mxbikesserver.md)
-- [Myth of Empires](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/mythofempiresserver.md)
-- [Nuclear Dawn](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/ndserver.md)
-- [Necesse](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/necserver.md)
-- [Nightingale](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/nightingale.md)
-- [No More Room in Hell](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/nmrihserver.md)
-- [No One Survived](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/noonesurvivedserver.md)
-- [Night of the Dead](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/notdserver.md)
-- [Natural Selection](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/nsserver.md)
-- [Operation: Harsh Doorstop](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/ohdserver.md)
-- [Opposing Force](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/opforserver.md)
-- [Outpost Zero](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/outpostzeroserver.md)
-- [Palworld](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/palworld.md)
-- [Path of Titans](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/pathoftitansserver.md)
-- [Project CARS 2](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/pcars2server.md)
-- [Project CARS](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/pcarserver.md)
-- [PixARK](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/pixarkserver.md)
-- [Police 1013](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/police1013server.md)
-- [Primal Carnage: Extinction](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/primalcarnageextinctionserver.md)
-- [Project Zomboid](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/projectzomboid.md)
-- [Pirates Vikings & Knights II](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/pvkiiserver.md)
-- [Pavlov VR](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/pvrserver.md)
-- [Quake 2](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/q2server.md)
-- [Quake 3 Arena](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/q3server.md)
-- [Quake 4](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/q4server.md)
-- [Quake Live](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/qlserver.md)
-- [QuakeWorld](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/qwserver.md)
-- [Ready or Not](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/readyornotserver.md)
-- [RedM](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/redmserver.md)
-- [Reign Of Dwarf](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/reignofdwarfserver.md)
-- [Reign Of Kings](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/reignofkingsserver.md)
-- [Remnants](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/remnantsserver.md)
-- [Return to Moria](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/returntomoriaserver.md)
-- [Ricochet](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/ricochetserver.md)
-- [RimWorld Together](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/rimworldtogetherserver.md)
-- [risingstorm2vietnam](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/risingstorm2vietnam.md)
-- [Risk of Rain 2](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/ror2server.md)
-- [Red Orchestra: Ostfront 41-45](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/roserver.md)
-- [Rising Storm 2: Vietnam](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/rs2server.md)
-- [Return to Castle Wolfenstein](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/rtcwserver.md)
-- [Rust](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/rust.md)
-- [Rising World](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/rwserver.md)
-- [Saleblazers](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/saleblazersserver.md)
-- [San Andreas Multiplayer](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/sampserver.md)
-- [Satisfactory](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/satisfactory.md)
-- [SCP: Secret Laboratory](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/scpslserver.md)
-- [SCUM](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/scumserver.md)
-- [Space Engineers](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/seserver.md)
-- [7 Days to Die](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/sevendaystodie.md)
-- [SourceForts Classic](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/sfcserver.md)
-- [Silica](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/silicaserver.md)
-- [Skyrim Together Reborn](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/skyrimtogetherrebornserver.md)
-- [Smalland](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/smallandserver.md)
-- [Sniper Elite 4](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/sniperelite4server.md)
-- [Soldat](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/solserver.md)
-- [Sons Of The Forest](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/sonsoftheforestserver.md)
-- [Soulmask](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/soulmask.md)
-- [Squad 44](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/squad44server.md)
-- [Squad](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/squadserver.md)
-- [Space Station 14](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/ss14server.md)
-- [Starbound](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/starbound.md)
-- [StarRupture](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/starruptureserver.md)
-- [Stationeers](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/stationeersserver.md)
-- [Staxel](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/staxelserver.md)
-- [Survive the Nights](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/stnserver.md)
-- [Stormworks](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/stormworksserver.md)
-- [Subnautica community](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/subnauticaserver.md)
-- [Subsistence](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/subsistenceserver.md)
-- [Sunkenland](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/sunkenlandserver.md)
-- [Sven Co-op](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/svenserver.md)
+- [[minecraft.velocity|Minecraft-Velocity]]
+- [[minecraft.waterfall|Minecraft-Waterfall]]
+- [[Miscreated|Miscreatedserver]]
+- [[Mordhau|Mordserver]]
+- [[Motor Town: Behind The Wheel|Motortownserver]]
+- [[Multi Theft Auto|Mtaserver]]
+- [[Mumble|Mumbleserver]]
+- [[Call of Duty: Modern Warfare 3|Mw3server]]
+- [[MX Bikes|Mxbikesserver]]
+- [[Myth of Empires|Mythofempiresserver]]
+- [[Nuclear Dawn|Ndserver]]
+- [[Necesse|Necserver]]
+- [[Nightingale|Nightingale]]
+- [[No More Room in Hell|Nmrihserver]]
+- [[No One Survived|Noonesurvivedserver]]
+- [[Night of the Dead|Notdserver]]
+- [[Natural Selection|Nsserver]]
+- [[Operation: Harsh Doorstop|Ohdserver]]
+- [[Opposing Force|Opforserver]]
+- [[Outpost Zero|Outpostzeroserver]]
+- [[Palworld|Palworld]]
+- [[Path of Titans|Pathoftitansserver]]
+- [[Project CARS 2|Pcars2server]]
+- [[Project CARS|Pcarserver]]
+- [[PixARK|Pixarkserver]]
+- [[Police 1013|Police1013server]]
+- [[Primal Carnage: Extinction|Primalcarnageextinctionserver]]
+- [[Project Zomboid|Projectzomboid]]
+- [[Pirates Vikings & Knights II|Pvkiiserver]]
+- [[Pavlov VR|Pvrserver]]
+- [[Quake 2|Q2server]]
+- [[Quake 3 Arena|Q3server]]
+- [[Quake 4|Q4server]]
+- [[Quake Live|Qlserver]]
+- [[QuakeWorld|Qwserver]]
+- [[Ready or Not|Readyornotserver]]
+- [[RedM|Redmserver]]
+- [[Reign Of Dwarf|Reignofdwarfserver]]
+- [[Reign Of Kings|Reignofkingsserver]]
+- [[Remnants|Remnantsserver]]
+- [[Return to Moria|Returntomoriaserver]]
+- [[Ricochet|Ricochetserver]]
+- [[RimWorld Together|Rimworldtogetherserver]]
+- [[risingstorm2vietnam|Risingstorm2vietnam]]
+- [[Risk of Rain 2|Ror2server]]
+- [[Red Orchestra: Ostfront 41-45|Roserver]]
+- [[Rising Storm 2: Vietnam|Rs2server]]
+- [[Return to Castle Wolfenstein|Rtcwserver]]
+- [[Rust|Rust]]
+- [[Rising World|Rwserver]]
+- [[Saleblazers|Saleblazersserver]]
+- [[San Andreas Multiplayer|Sampserver]]
+- [[Satisfactory|Satisfactory]]
+- [[SCP: Secret Laboratory|Scpslserver]]
+- [[SCUM|Scumserver]]
+- [[Space Engineers|Seserver]]
+- [[7 Days to Die|Sevendaystodie]]
+- [[SourceForts Classic|Sfcserver]]
+- [[Silica|Silicaserver]]
+- [[Skyrim Together Reborn|Skyrimtogetherrebornserver]]
+- [[Smalland|Smallandserver]]
+- [[Sniper Elite 4|Sniperelite4server]]
+- [[Soldat|Solserver]]
+- [[Sons Of The Forest|Sonsoftheforestserver]]
+- [[Soulmask|Soulmask]]
+- [[Squad 44|Squad44server]]
+- [[Squad|Squadserver]]
+- [[Space Station 14|Ss14server]]
+- [[Starbound|Starbound]]
+- [[StarRupture|Starruptureserver]]
+- [[Stationeers|Stationeersserver]]
+- [[Staxel|Staxelserver]]
+- [[Survive the Nights|Stnserver]]
+- [[Stormworks|Stormworksserver]]
+- [[Subnautica community|Subnauticaserver]]
+- [[Subsistence|Subsistenceserver]]
+- [[Sunkenland|Sunkenlandserver]]
+- [[Sven Co-op|Svenserver]]
 - [[Team Fortress 2|Team-Fortress-2]]
-- [Team Fortress 2-specific](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/teamfortress2.md)
-- [terraria.DEFAULT](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/terraria-default.md)
-- [TShock](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/terraria-tshock.md)
-- [Terraria vanilla](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/terraria-vanilla.md)
-- [TerraTech Worlds](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/terratechworldsserver.md)
-- [tf2](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/tf2.md)
-- [tf2server](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/tf2server.md)
-- [Team Fortress Classic](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/tfcserver.md)
-- [The Forest](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/theforestserver.md)
-- [The Front](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/thefrontserver.md)
-- [The Isle](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/tiserver.md)
-- [Trackmania](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/trackmaniaserver.md)
-- [TeamSpeak 3](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/ts3server.md)
-- [The Specialists](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/tsserver.md)
-- [Teeworlds](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/twserver.md)
-- [Unturned](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/unturned.md)
-- [Unreal Tournament 2004](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/ut2k4server.md)
-- [Unreal Tournament 99](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/ut99server.md)
-- [Valheim](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/valheim.md)
-- [VEIN](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/veinserver.md)
-- [Vintage Story](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/vintagestoryserver.md)
-- [V Rising](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/vrserver.md)
-- [Vampire Slayer](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/vsserver.md)
-- [Mount & Blade: Warband](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/warbandserver.md)
-- [Warfork](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/wfserver.md)
-- [Wreckfest](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/wreckfestserver.md)
-- [Wurm Unlimited](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/wurmserver.md)
-- [Xonotic](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/xntserver.md)
-- [Zombie Master: Reborn](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/zmrserver.md)
-- [Zombie Panic! Source](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/servers/zpsserver.md)
+- [[Team Fortress 2-specific|Teamfortress2]]
+- [[terraria.DEFAULT|Terraria-Default]]
+- [[TShock|Terraria-Tshock]]
+- [[Terraria vanilla|Terraria-Vanilla]]
+- [[TerraTech Worlds|Terratechworldsserver]]
+- [[tf2|Tf2]]
+- [[tf2server|Tf2server]]
+- [[Team Fortress Classic|Tfcserver]]
+- [[The Forest|Theforestserver]]
+- [[The Front|Thefrontserver]]
+- [[The Isle|Tiserver]]
+- [[Trackmania|Trackmaniaserver]]
+- [[TeamSpeak 3|Ts3server]]
+- [[The Specialists|Tsserver]]
+- [[Teeworlds|Twserver]]
+- [[Unturned|Unturned]]
+- [[Unreal Tournament 2004|Ut2k4server]]
+- [[Unreal Tournament 99|Ut99server]]
+- [[Valheim|Valheim]]
+- [[VEIN|Veinserver]]
+- [[Vintage Story|Vintagestoryserver]]
+- [[V Rising|Vrserver]]
+- [[Vampire Slayer|Vsserver]]
+- [[Mount & Blade: Warband|Warbandserver]]
+- [[Warfork|Wfserver]]
+- [[Wreckfest|Wreckfestserver]]
+- [[Wurm Unlimited|Wurmserver]]
+- [[Xonotic|Xntserver]]
+- [[Zombie Master: Reborn|Zmrserver]]
+- [[Zombie Panic! Source|Zpsserver]]
 
 ## Other Guides
 
-- [Game Server Support Tracker](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/game-server-support.md)
-- [Platform Support](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/platform-support.md)
-- [Manual Download Fallbacks](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/manual-download-fallbacks.md)
+- [[Game Server Support Tracker|Game-Server-Support]]
+- [[Platform Support|Platform-Support]]
+- [[Manual Download Fallbacks|Manual-Download-Fallbacks]]
 
 Each guide tries to show:
 
