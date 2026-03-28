@@ -229,7 +229,7 @@ bash ./lint.sh
 
 ## CI Topology
 
-The GitHub Actions workflow is [`.github/workflows/unittest.yaml`](https://github.com/SectorAlpha/AlphaGSM/blob/master/github/workflows/unittest.yaml).
+The GitHub Actions workflow is [`.github/workflows/unittest.yaml`](https://github.com/SectorAlpha/AlphaGSM/blob/master/.github/workflows/unittest.yaml).
 
 Current job layout:
 
@@ -251,7 +251,7 @@ Current matrix targets:
 
 There is also a documentation publishing workflow:
 
-- [`.github/workflows/wiki-sync.yaml`](https://github.com/SectorAlpha/AlphaGSM/blob/master/github/workflows/wiki-sync.yaml)
+- [`.github/workflows/wiki-sync.yaml`](https://github.com/SectorAlpha/AlphaGSM/blob/master/.github/workflows/wiki-sync.yaml)
 
 That workflow mirrors selected repository docs into the GitHub wiki by pushing to the wiki repository.
 

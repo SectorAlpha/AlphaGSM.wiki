@@ -97,7 +97,7 @@ alphagsm itmc status
   - `max-players` — Maximum players
   - `level-seed` — World generation seed
   - `online-mode` — Mojang authentication
-- **Template**: See [server-templates/minecraft-vanilla/](https://github.com/SectorAlpha/AlphaGSM/blob/master/server-templates/minecraft-vanilla/) if available
+- **Template**: See [server-templates/minecraft-vanilla/](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/server-templates/minecraft-vanilla) if available
 
 ### Maps and Mods
 
