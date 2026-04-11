@@ -4,6 +4,10 @@ This folder is for people who want help running a specific server.
 
 If you are not sure where to start, pick your server below and follow that guide.
 
+## Deployment Guides
+
+- [[Run AlphaGSM In Docker|Docker-Manager]]
+
 ## Server Guides
 
 - [[Abiotic Factor|Abfserver]]
