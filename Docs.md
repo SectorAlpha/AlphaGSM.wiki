@@ -1,14 +1,63 @@
 # AlphaGSM Documentation
 
-This folder is for people who want help running a specific server.
+AlphaGSM is a command-line manager for dedicated game servers. The same four
+steps work for every supported game:
 
-If you are not sure where to start, pick your server below and follow that guide.
+| Step | Command | What it does |
+| --- | --- | --- |
+| Create | `alphagsm <name> create <module>` | Register the server |
+| Setup | `alphagsm <name> setup` | Download files and write config |
+| Launch | `alphagsm <name> start` | Run it on the host or in Docker |
+| Verify | `status` / `query` / `info` | Confirm it is actually up |
+
+Stop with `alphagsm <name> stop`. Back up with `backup`. Update Steam games
+with `update`.
+
+**If you just want to run a game**, pick a guide below and copy the commands.
+**If you want to add a game to AlphaGSM**, use
+[[Adding A Game Server|Adding-A-Game-Server]].
+
+## Start here
+
+| I want to… | Read |
+| --- | --- |
+| Get AlphaGSM installed | [[Getting Started|Getting-Started]] |
+| See every command (`restore`, `kill`, `activate`, `send`, …) | [[Everyday Commands|Commands]] |
+| Run AlphaGSM itself in Docker | [[Run AlphaGSM In Docker|Docker-Manager]] |
+| Keep AlphaGSM on the host, run games in Docker | [[Run Docker-Backed Servers From Host AlphaGSM|Docker-Runtime-Host]] |
+| See which games currently pass | [[Game Server Support Tracker|Game-Server-Support]] |
+| Install TF2 / Source mods or Minecraft plugins | [[Installing Mods|Installing-Mods]] |
+| Update a game or AlphaGSM itself | [[Updating Servers And AlphaGSM|Updating]] |
+| SteamCMD login for AUTH-gated games | [[SteamCMD Auth Profiles|Steamcmd-Auth]] (not implemented yet) |
+| Add or change a game module | [[Adding A Game Server|Adding-A-Game-Server]] |
+| Work on AlphaGSM internals | [[Developer Guide|Developers]] |
+
+## Project Reports
+
+- [[Module Parity Report|Module-Parity-Report]]
+- [[Platform Support|Platform-Support]]
+- [[Test Status|Test-Status]]
+- [[Manual Download Fallbacks|Manual-Download-Fallbacks]]
 
 ## Deployment Guides
 
+- [[Run Docker-Backed Servers From Host AlphaGSM|Docker-Runtime-Host]]
 - [[Run AlphaGSM In Docker|Docker-Manager]]
+- [[Standalone Binaries|Standalone-Binaries]]
+- [[World creation and reset|World-Management]]
 
 ## Server Guides
+
+Popular starting points:
+
+- [[Minecraft Vanilla|Minecraft-Vanilla]]
+- [[Team Fortress 2|Teamfortress2]]
+- [[Palworld|Palworld]]
+- [[Half-Life 2: Deathmatch|Hl2dmserver]]
+
+<details>
+<summary>All server guides</summary>
+
 
 - [[Abiotic Factor|Abfserver]]
 - [[Assetto Corsa Competizione|Accserver]]
@@ -256,8 +305,15 @@ If you are not sure where to start, pick your server below and follow that guide
 - [[Zombie Master: Reborn|Zmrserver]]
 - [[Zombie Panic! Source|Zpsserver]]
 
+</details>
+
 ## Other Guides
 
+- [[Everyday Commands|Commands]]
+- [[Adding A Game Server|Adding-A-Game-Server]]
+- [[Installing Mods|Installing-Mods]]
+- [[Updating Servers And AlphaGSM|Updating]]
+- [[SteamCMD Auth Profiles|Steamcmd-Auth]]
 - [[Game Server Support Tracker|Game-Server-Support]]
 - [[Platform Support|Platform-Support]]
 - [[Manual Download Fallbacks|Manual-Download-Fallbacks]]
