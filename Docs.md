@@ -28,8 +28,9 @@ with `update`.
 | Keep AlphaGSM on the host, run games in Docker | [[Run Docker-Backed Servers From Host AlphaGSM|Docker-Runtime-Host]] |
 | See which games currently pass | [[Game Server Support Tracker|Game-Server-Support]] |
 | Install TF2 / Source mods or Minecraft plugins | [[Installing Mods|Installing-Mods]] |
+| Import owned game files from a folder or archive | [[Owned Game Assets|Owned-Assets]] |
 | Update a game or AlphaGSM itself | [[Updating Servers And AlphaGSM|Updating]] |
-| SteamCMD login for AUTH-gated games | [[SteamCMD Auth Profiles|Steamcmd-Auth]] (not implemented yet) |
+| Log in for Steam-owned file setup | [[SteamCMD Auth Profiles|Steamcmd-Auth]] |
 | Add or change a game module | [[Adding A Game Server|Adding-A-Game-Server]] |
 | Work on AlphaGSM internals | [[Developer Guide|Developers]] |
 
@@ -264,6 +265,7 @@ Popular starting points:
 - [[Squad 44|Squad44server]]
 - [[Squad|Squadserver]]
 - [[Space Station 14|Ss14server]]
+- [[Project Reclaimer — pending real BYO validation|Projectreclaimer]]
 - [[Starbound|Starbound]]
 - [[StarRupture|Starruptureserver]]
 - [[Stationeers|Stationeersserver]]
