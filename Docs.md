@@ -22,6 +22,7 @@ with `update`.
 | I want to… | Read |
 | --- | --- |
 | Get AlphaGSM installed | [[Getting Started|Getting-Started]] |
+| Take or skip the guided setup tour | [[First-run setup|First-Run-Setup]] |
 | Run or maintain AlphaGSM with an AI agent | [[Agent Operations|Agent-Operations]] |
 | See every command (`restore`, `kill`, `activate`, `send`, …) | [[Everyday Commands|Commands]] |
 | Run AlphaGSM itself in Docker | [[Run AlphaGSM In Docker|Docker-Manager]] |
