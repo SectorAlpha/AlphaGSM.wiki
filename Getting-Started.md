@@ -25,6 +25,12 @@ The everyday flow is always the same:
 Then `stop`, `backup`, or `update` as needed. Pick a game from
 [[the server guides|Docs]] if you want the exact module name.
 
+For app downloads, use the official [GitHub Releases](https://github.com/SectorAlpha/AlphaGSM/releases).
+The [code signing policy](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/releases/code-signing-policy.md) explains verified
+updates and the current unsigned Windows/macOS bootstrap packages. If update
+verification fails, keep the current version and follow the
+[recovery guide](https://github.com/SectorAlpha/AlphaGSM/blob/master/docs/releases/release-recovery.md).
+
 After installation, run `./alphagsm` in a terminal for an optional setup tour.
 Press Enter to skip, use `./alphagsm --welcome` to replay, or
 `./alphagsm --skip-welcome` to skip from a script. The tour can help create a
